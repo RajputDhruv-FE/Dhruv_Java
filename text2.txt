@@ -1,0 +1,1 @@
+hello 10 world 20 30 java 43 programm 70
